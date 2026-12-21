@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My index</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 24px;
+    }
+    .hero-title {
+      color: red;
+      font-style: italic;
+      text-align: center;
+    }
+    .subtitle {
+      text-align: center;
+      font-weight: bold;
+      font-size: 24px;
+    }
+    .lead-copy {
+      text-align: center;
+      font-size: 12px;
+    }
+    .tasks-heading {
+      text-decoration: underline;
+    }
+    .tasks-list {
+      font-weight: bold;
+    }
+    .second-task {
+      color: red;
+    }
+    .nested-roman {
+      color: blue;
+      font-weight: normal;
+    }
+    .nested-green {
+      color: green;
+    }
+    .third-task-label {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <h1 class="hero-title">This my First website</h1>
+
+  <p class="subtitle">this text is bold with size 5 The standard Lorem Ipsum passage</p>
+
+  <p class="lead-copy">
+    Sample placeholder text for the intro paragraph in the task layout.
+  </p>
+
+  <hr>
+
+  <h4 class="tasks-heading">TASKS</h4>
+
+  <ul class="tasks-list">
+    <li>first task</li>
+    <li class="second-task">
+      second task
+      <ol type="i" class="nested-roman">
+        <li>
+          nested item
+          <ul class="nested-green">
+            <li>nested item</li>
+            <li>nested item</li>
+          </ul>
+        </li>
+        <li>nested item</li>
+      </ol>
+    </li>
+    <li>
+      <span class="third-task-label">third task==&gt;</span>
+      <a href="page2.html#end">click here</a>
+    </li>
+  </ul>
+</body>
+</html>
